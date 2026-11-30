@@ -68,57 +68,100 @@ lang_pair: /en/publications/
 </style>
 
 
-<h2 id="forthcoming">已录用论文（Forthcoming）</h2>
+## 2026
+
+<div class="pub-item">
+  <div class="pub-citation">
+    Shuhua Sun, Shiyang Gong, <b>Yinliang (Ricky) Tan</b>,
+    "The Workplace GenAI Usage Divide: A Genetics-Informed Cognitive and Metacognitive Account",
+    <i>Information Systems Research</i>, 录用稿（Just Accepted）。
+    <br><small>录用稿上线：2026-11-13</small>
+    <span class="pub-links">
+      <a href="https://pubsonline.informs.org/doi/10.1287/isre.2025.2709" target="_blank" rel="noopener">[期刊]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{sun2026workplace,
+  title={The Workplace {GenAI} Usage Divide: A Genetics-Informed Cognitive and Metacognitive Account},
+  author={Sun, Shuhua and Gong, Shiyang and Tan, Yinliang},
+  journal={Information Systems Research},
+  year={2026},
+  doi={10.1287/isre.2025.2709},
+  note={Accepted manuscript posted online on November 13, 2026}
+}
+        </div>
+      </details>
+    </span>
+  </div>
+  <details class="core-insight">
+    <summary>核心介绍 (Core Insight)</summary>
+    <div class="insight-content">研究结合遗传数据、问卷和 21 个月的使用日志，发现与教育程度相关的多基因评分与员工使用生成式 AI 的频率和交互强度有关。作者考察了员工对 AI 可信度和任务所需专业知识来源的判断如何解释使用差异。</div>
+  </details>
+</div>
+
+<div class="pub-item" id="digital-platforms-ai">
+  <div class="pub-citation">
+    Edward Anderson, Nitin Joglekar, Sunil Mithas, Geoffrey Parker, <b>Yinliang (Ricky) Tan</b>,
+    "Digital platforms meet artificial intelligence: Implications for POM research and practice",
+    <i>Production and Operations Management</i>, OnlineFirst.
+    <br><small>在线发表：2026-11-13。</small>
+    <span class="pub-links">
+      <a href="https://doi.org/10.1177/10591478261510182" target="_blank" rel="noopener">[期刊]</a> |
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7708938" target="_blank" rel="noopener">[旧题名预印本]</a> |
+      <a href="/files/Digital%20Platforms.pdf" target="_blank" rel="noopener">[早期摘要]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{anderson2026digital,
+  title={Digital platforms meet artificial intelligence: Implications for {POM} research and practice},
+  author={Anderson, Edward and Joglekar, Nitin and Mithas, Sunil and Parker, Geoffrey and Tan, Yinliang},
+  journal={Production and Operations Management},
+  year={2026},
+  doi={10.1177/10591478261510182},
+  note={Published online on November 13, 2026}
+}
+        </div>
+      </details>
+    </span>
+  </div>
+  <details class="core-insight">
+    <summary>核心介绍 (Core Insight)</summary>
+    <div class="insight-content">这篇论文提出数字平台与人工智能的运营管理研究议程。作者梳理 AI、数字孪生等技术如何嵌入企业流程，并指出预测、流程协调与人工监督等机制值得进一步研究。</div>
+  </details>
+</div>
 
 <div class="pub-item">
   <div class="pub-citation">
     Shichen Zhang, Liang Peng, <b>Yinliang (Ricky) Tan</b>,
-    "AI Error or AI Creativity? Attributional Ambiguity in AI-Generated Expectation-Violating Pre-Rolls",
-    <i>Information &amp; Management</i>, 已录用，待刊（Forthcoming）.
+    "AI error or AI creativity? Attributional ambiguity in AI-generated expectation-violating prerolls",
+    <i>Information &amp; Management</i>。
+    <br><small>在线发表：2026-11-09。拟编入 2027 年 1 月第 64 卷第 1 期，文章编号 104465。</small>
     <span class="pub-links">
-      <a href="/files/2026-IM-AI-Prerolls.pdf" target="_blank" rel="noopener" download>[PDF]</a> | <a href="https://www.ceibs.edu/node/30156" target="_blank" rel="noopener">[官方信息]</a> |
+      <a href="/files/2026-IM-AI-Prerolls.pdf" target="_blank" rel="noopener" download>[PDF]</a> |
+      <a href="https://doi.org/10.1016/j.im.2026.104465" target="_blank" rel="noopener">[期刊]</a> |
       <details class="cite-box">
         <summary class="cite-toggle">[Cite]</summary>
         <div class="bibtex-code">
-@article{zhangforthcomingaierror,
-  title={AI Error or AI Creativity? Attributional Ambiguity in AI-Generated Expectation-Violating Pre-Rolls},
+@article{zhang2027aierror,
+  title={&#123;AI&#125; error or {AI} creativity? Attributional ambiguity in {AI}-generated expectation-violating prerolls},
   author={Zhang, Shichen and Peng, Liang and Tan, Yinliang},
   journal={Information \&amp; Management},
-  note={Forthcoming},
-  url={https://www.ceibs.edu/node/30156}
+  year={2027},
+  volume={64},
+  number={1},
+  pages={104465},
+  doi={10.1016/j.im.2026.104465},
+  note={Available online on November 9, 2026}
 }
         </div>
       </details>
     </span>
   </div>
+  <details class="core-insight">
+    <summary>核心介绍 (Core Insight)</summary>
+    <div class="insight-content">这项短视频广告田野实验比较了 AI 生成的反常动作和反常画面。反常动作提高了观众的持续参与度，反常画面对持续参与度的影响未达统计显著。两种前贴片都提高了转化。</div>
+  </details>
 </div>
-
-<div class="pub-item">
-  <div class="pub-citation">
-    Edward Anderson, Nitin Joglekar, Sunil Mithas, Geoffrey Parker, <b>Yinliang (Ricky) Tan</b>,
-    "Digital Platforms, Innovation, and Transformation in the Age of Artificial Intelligence",
-    <i>Production and Operations Management</i>, 已录用，待刊（Forthcoming）.
-    <span class="pub-links">
-      <a href="/files/Digital Platforms.pdf" target="_blank" rel="noopener">[早期摘要]</a> | <a href="https://www.ceibs.edu/teacher/25029" target="_blank" rel="noopener">[官方信息]</a> |
-      <details class="cite-box">
-        <summary class="cite-toggle">[Cite]</summary>
-        <div class="bibtex-code">
-@article{andersonforthcomingdigital,
-  title={Digital Platforms, Innovation, and Transformation in the Age of Artificial Intelligence},
-  author={Anderson, Edward and Joglekar, Nitin and Mithas, Sunil and Parker, Geoffrey and Tan, Yinliang},
-  journal={Production and Operations Management},
-  note={Forthcoming},
-  url={https://www.ceibs.edu/teacher/25029}
-}
-        </div>
-      </details>
-    </span>
-  </div>
-</div>
-
-<hr>
-
-## 2026
 
 <div class="pub-item">
   <div class="pub-citation">
@@ -179,6 +222,33 @@ lang_pair: /en/publications/
     <summary>核心介绍 (Core Insight)</summary>
     <div class="insight-content">研究比较评论出现前的预先质量认证与评论出现后的回应式认证。预先认证有助于引导消费者判断，却可能因成本降低期望利润；回应式认证可以选择性纠正负面偏差，在评论波动较大时可能更有利。最优方式取决于认证成本和评论偏差程度。</div>
   </details>
+</div>
+
+<div class="pub-item">
+  <div class="pub-citation">
+    Xianjun Geng, Nicholas G. Hall, Rakesh R. Mallipeddi, <b>Yinliang (Ricky) Tan</b>,
+    "The Business of Sports: An Operations Perspective",
+    <i>Production and Operations Management</i>, 35(6), 2417–2436, 2026-06.
+    <br><small>在线首发版本日期：2026-01-19。</small>
+    <span class="pub-links">
+      <a href="https://doi.org/10.1177/10591478251406726" target="_blank" rel="noopener">[期刊]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{geng2026sports,
+  title={The Business of Sports: An Operations Perspective},
+  author={Geng, Xianjun and Hall, Nicholas G. and Mallipeddi, Rakesh R. and Tan, Yinliang},
+  journal={Production and Operations Management},
+  volume={35},
+  number={6},
+  pages={2417--2436},
+  year={2026},
+  doi={10.1177/10591478251406726}
+}
+        </div>
+      </details>
+    </span>
+  </div>
 </div>
 
 <div class="pub-item">

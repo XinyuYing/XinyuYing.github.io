@@ -73,15 +73,14 @@ lang_pair: /en/speaking/
 
 <div class="section-title">Latest Insights</div>
 
-<p>日期按所链接的中欧官网页面标注；同篇文章的编辑版与早期文章合并列示。</p>
+<p>日期以所链接的原媒体或中欧官网页面为准。同篇文章的不同版本合并列示。</p>
 
 <!-- BEGIN CEIBS AUTO-UPDATED INSIGHTS -->
 <div class="speech-list">
 
   <div class="speech-item">
-    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30235" target="_blank"
-       title="AI接手基础任务后，企业仍需保留新人接触真实业务、获得导师指导并逐步承担责任的机会。">
-      “AI接手入门工作 年轻人从哪里起步” 36氪. 谭寅亮. 2026年11月.
+    <a href="https://cn.ceibs.edu/video/30397" target="_blank" rel="noopener">
+      《智能跃迁》看见AI落地的真实抉择。媒体视频，中央广播电台（中欧发布）。谭寅亮，2026 年 11 月 25 日。
     </a>
   </div>
 
@@ -90,10 +89,23 @@ lang_pair: /en/speaking/
 <div class="speech-list">
 
   <div class="speech-item">
-    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30042" target="_blank"
-       title="华勤技术的竞争力来自研发、供应链和制造知识的积累与复用；AI的价值取决于它能否进入核心业务流程。">
-      “华勤技术：在ODM红海中拼杀出的全球第一” 商学院杂志. 谭寅亮. 2026年9月.
+    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30235" target="_blank"
+       title="AI接手基础任务后，企业仍需保留新人接触真实业务、获得导师指导并逐步承担责任的机会。">
+      “AI接手入门工作 年轻人从哪里起步” 36氪. 谭寅亮. 2026 年 11 月 4 日。
     </a>
+    <a href="https://www.36kr.com/p/4055051071902851" target="_blank" rel="noopener" style="font-size: 0.9rem;">36氪原文 ↗</a>
+  </div>
+
+</div>
+
+<div class="speech-list">
+
+  <div class="speech-item">
+    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30042" target="_blank"
+       title="《商学院》报道华勤技术的研发和制造能力，文中引用谭寅亮对制造业竞争力的分析。">
+      “华勤技术：在ODM红海中拼杀出的全球第一” 《商学院》杂志. 钱丽娜（文中引用谭寅亮）. 2026 年 9 月 28 日。
+    </a>
+    <a href="https://www.sohu.com/a/1081751213_377096" target="_blank" rel="noopener" style="font-size: 0.9rem;">《商学院》原文 ↗</a>
   </div>
 
 </div>
@@ -103,8 +115,9 @@ lang_pair: /en/speaking/
   <div class="speech-item">
     <a href="https://cn.ceibs.edu/media/press-clippings/faculty/29845" target="_blank"
        title="免费用户的反馈可能改善AI产品，但企业还要权衡推理成本与付费替代；免费模式的盈利和用户福利效果取决于具体条件。">
-      “免费AI到底在赚什么” 财新网. 谭寅亮、鲁薏. 2026年9月.
+      “免费AI到底在赚什么” 财新网. 谭寅亮、鲁薏. 2026 年 9 月 18 日。
     </a>
+    <a href="https://opinion.caixin.com/m/2026-09-18/102486095.html" target="_blank" rel="noopener" style="font-size: 0.9rem;">财新原文 ↗</a>
   </div>
 
 </div>

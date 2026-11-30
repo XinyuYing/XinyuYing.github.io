@@ -66,15 +66,14 @@ lang_pair: /speaking/
 
 <div class="section-title">Latest Insights</div>
 
-<p>English titles are translations; links lead to Chinese-language CEIBS pages. Dates follow the linked CEIBS postings.</p>
+<p>English titles are translations. Links lead to Chinese-language sources. Dates follow the original outlets or the dates shown by CEIBS.</p>
 
 <!-- BEGIN CEIBS AUTO-UPDATED INSIGHTS -->
 <div class="speech-list">
 
   <div class="speech-item">
-    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30235" target="_blank"
-       title="As AI takes over routine tasks, employers need to preserve practical learning, mentoring, and opportunities for new employees to take responsibility.">
-      “AI Takes Over Entry-Level Work: Where Can Young People Begin?” 36Kr. Yinliang Tan. November 2026.
+    <a href="https://cn.ceibs.edu/video/30397" target="_blank" rel="noopener">
+      “AI Transformation in China: The Choices Companies Face When Putting AI to Work.” Video in Chinese. 中央广播电台 (via CEIBS). Yinliang Tan, November 25, 2026.
     </a>
   </div>
 
@@ -83,10 +82,23 @@ lang_pair: /speaking/
 <div class="speech-list">
 
   <div class="speech-item">
-    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30042" target="_blank"
-       title="Huaqin illustrates how reusable engineering knowledge and integration across R&amp;D, supply chains, and manufacturing can turn AI into an organizational capability.">
-      “Huaqin Technology: Becoming the Global Leader in a Fiercely Competitive ODM Market” Business School Magazine. Yinliang Tan. September 2026.
+    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30235" target="_blank"
+       title="As AI takes over routine tasks, employers need to preserve practical learning, mentoring, and opportunities for new employees to take responsibility.">
+      “AI Takes Over Entry-Level Work: Where Can Young People Begin?” 36Kr. Yinliang Tan. November 4, 2026.
     </a>
+    <a href="https://www.36kr.com/p/4055051071902851" target="_blank" rel="noopener" style="font-size: 0.9rem;">Original at 36Kr ↗</a>
+  </div>
+
+</div>
+
+<div class="speech-list">
+
+  <div class="speech-item">
+    <a href="https://cn.ceibs.edu/media/press-clippings/faculty/30042" target="_blank"
+       title="Business School Magazine covers Huaqin’s engineering and manufacturing capabilities and quotes Yinliang Tan on manufacturing competitiveness.">
+      “Huaqin Technology: Becoming the Global Leader in a Fiercely Competitive ODM Market” Business School Magazine. By Qian Lina, quoting Yinliang Tan. September 28, 2026.
+    </a>
+    <a href="https://www.sohu.com/a/1081751213_377096" target="_blank" rel="noopener" style="font-size: 0.9rem;">Original at Business School Magazine’s Sohu channel ↗</a>
   </div>
 
 </div>
@@ -96,8 +108,9 @@ lang_pair: /speaking/
   <div class="speech-item">
     <a href="https://cn.ceibs.edu/media/press-clippings/faculty/29845" target="_blank"
        title="User feedback can improve AI services, but firms must weigh learning benefits against service costs and paid-tier substitution; neither profit nor user welfare gains are automatic.">
-      “How Does Free AI Make Money?” Caixin. Yinliang Tan and Michelle Y. Lu. September 2026.
+      “How Does Free AI Make Money?” Caixin. Yinliang Tan and Michelle Y. Lu. September 18, 2026.
     </a>
+    <a href="https://opinion.caixin.com/m/2026-09-18/102486095.html" target="_blank" rel="noopener" style="font-size: 0.9rem;">Original at Caixin ↗</a>
   </div>
 
 </div>

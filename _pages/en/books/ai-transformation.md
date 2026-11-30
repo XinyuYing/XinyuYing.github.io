@@ -20,5 +20,9 @@ description: "An overview of the Chinese-language book AI Transformation in Chin
 
 Drawing on real management practices in Chinese companies, this book examines how organizations turn AI from a technical experiment into business value while navigating choices across strategy, processes, organization, and governance.
 
+<h2 class="book-detail__heading">Related video</h2>
+
+[AI Transformation in China: The Choices Companies Face When Putting AI to Work](https://cn.ceibs.edu/video/30397) (in Chinese, credited to 中央广播电台 and posted by CEIBS on November 25, 2026)
+
 [← Back to Books](/en/books/)
 </div>

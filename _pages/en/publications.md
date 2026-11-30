@@ -68,57 +68,100 @@ lang_pair: /publications/
 </style>
 
 
-<h2 id="forthcoming">Forthcoming</h2>
+## 2026
+
+<div class="pub-item">
+  <div class="pub-citation">
+    Shuhua Sun, Shiyang Gong, <b>Yinliang (Ricky) Tan</b>,
+    "The Workplace GenAI Usage Divide: A Genetics-Informed Cognitive and Metacognitive Account",
+    <i>Information Systems Research</i>, Just Accepted.
+    <br><small>Accepted manuscript posted online: November 13, 2026.</small>
+    <span class="pub-links">
+      <a href="https://pubsonline.informs.org/doi/10.1287/isre.2025.2709" target="_blank" rel="noopener">[Journal]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{sun2026workplace,
+  title={The Workplace {GenAI} Usage Divide: A Genetics-Informed Cognitive and Metacognitive Account},
+  author={Sun, Shuhua and Gong, Shiyang and Tan, Yinliang},
+  journal={Information Systems Research},
+  year={2026},
+  doi={10.1287/isre.2025.2709},
+  note={Accepted manuscript posted online on November 13, 2026}
+}
+        </div>
+      </details>
+    </span>
+  </div>
+  <details class="core-insight">
+    <summary>Core Insight</summary>
+    <div class="insight-content">Using genetic data, surveys, and 21 months of usage logs, the study finds an association between an educational attainment polygenic score and how often and intensely employees use generative AI. The authors examine how judgments about AI credibility and where to find relevant expertise may help explain differences in usage.</div>
+  </details>
+</div>
+
+<div class="pub-item" id="digital-platforms-ai">
+  <div class="pub-citation">
+    Edward Anderson, Nitin Joglekar, Sunil Mithas, Geoffrey Parker, <b>Yinliang (Ricky) Tan</b>,
+    "Digital platforms meet artificial intelligence: Implications for POM research and practice",
+    <i>Production and Operations Management</i>, OnlineFirst.
+    <br><small>Published online: November 13, 2026.</small>
+    <span class="pub-links">
+      <a href="https://doi.org/10.1177/10591478261510182" target="_blank" rel="noopener">[Journal]</a> |
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7708938" target="_blank" rel="noopener">[Preprint under earlier title]</a> |
+      <a href="/files/Digital%20Platforms.pdf" target="_blank" rel="noopener">[Earlier abstract]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{anderson2026digital,
+  title={Digital platforms meet artificial intelligence: Implications for {POM} research and practice},
+  author={Anderson, Edward and Joglekar, Nitin and Mithas, Sunil and Parker, Geoffrey and Tan, Yinliang},
+  journal={Production and Operations Management},
+  year={2026},
+  doi={10.1177/10591478261510182},
+  note={Published online on November 13, 2026}
+}
+        </div>
+      </details>
+    </span>
+  </div>
+  <details class="core-insight">
+    <summary>Core Insight</summary>
+    <div class="insight-content">The article sets out an operations management research agenda for digital platforms and AI. It connects applications such as AI and digital twins to mechanisms that may improve operations, including prediction, workflow coordination, and human oversight.</div>
+  </details>
+</div>
 
 <div class="pub-item">
   <div class="pub-citation">
     Shichen Zhang, Liang Peng, <b>Yinliang (Ricky) Tan</b>,
-    "AI Error or AI Creativity? Attributional Ambiguity in AI-Generated Expectation-Violating Pre-Rolls",
-    <i>Information &amp; Management</i>, Forthcoming.
+    "AI error or AI creativity? Attributional ambiguity in AI-generated expectation-violating prerolls",
+    <i>Information &amp; Management</i>.
+    <br><small>Available online: November 9, 2026. Scheduled for January 2027, 64(1), article 104465.</small>
     <span class="pub-links">
-      <a href="/files/2026-IM-AI-Prerolls.pdf" target="_blank" rel="noopener" download>[PDF]</a> | <a href="https://www.ceibs.edu/node/30156" target="_blank" rel="noopener">[Official record]</a> |
+      <a href="/files/2026-IM-AI-Prerolls.pdf" target="_blank" rel="noopener" download>[PDF]</a> |
+      <a href="https://doi.org/10.1016/j.im.2026.104465" target="_blank" rel="noopener">[Journal]</a> |
       <details class="cite-box">
         <summary class="cite-toggle">[Cite]</summary>
         <div class="bibtex-code">
-@article{zhangforthcomingaierror,
-  title={AI Error or AI Creativity? Attributional Ambiguity in AI-Generated Expectation-Violating Pre-Rolls},
+@article{zhang2027aierror,
+  title={&#123;AI&#125; error or {AI} creativity? Attributional ambiguity in {AI}-generated expectation-violating prerolls},
   author={Zhang, Shichen and Peng, Liang and Tan, Yinliang},
   journal={Information \&amp; Management},
-  note={Forthcoming},
-  url={https://www.ceibs.edu/node/30156}
+  year={2027},
+  volume={64},
+  number={1},
+  pages={104465},
+  doi={10.1016/j.im.2026.104465},
+  note={Available online on November 9, 2026}
 }
         </div>
       </details>
     </span>
   </div>
+  <details class="core-insight">
+    <summary>Core Insight</summary>
+    <div class="insight-content">A field experiment compares short video ads that open with an unexpected AI-generated action or image. Unusual actions increased sustained engagement. Unusual imagery had no statistically significant effect on that measure. Both types of opening increased conversion.</div>
+  </details>
 </div>
-
-<div class="pub-item">
-  <div class="pub-citation">
-    Edward Anderson, Nitin Joglekar, Sunil Mithas, Geoffrey Parker, <b>Yinliang (Ricky) Tan</b>,
-    "Digital Platforms, Innovation, and Transformation in the Age of Artificial Intelligence",
-    <i>Production and Operations Management</i>, Forthcoming.
-    <span class="pub-links">
-      <a href="/files/Digital Platforms.pdf" target="_blank" rel="noopener">[Earlier abstract]</a> | <a href="https://www.ceibs.edu/teacher/25029" target="_blank" rel="noopener">[Official record]</a> |
-      <details class="cite-box">
-        <summary class="cite-toggle">[Cite]</summary>
-        <div class="bibtex-code">
-@article{andersonforthcomingdigital,
-  title={Digital Platforms, Innovation, and Transformation in the Age of Artificial Intelligence},
-  author={Anderson, Edward and Joglekar, Nitin and Mithas, Sunil and Parker, Geoffrey and Tan, Yinliang},
-  journal={Production and Operations Management},
-  note={Forthcoming},
-  url={https://www.ceibs.edu/teacher/25029}
-}
-        </div>
-      </details>
-    </span>
-  </div>
-</div>
-
-<hr>
-
-## 2026
 
 <div class="pub-item">
   <div class="pub-citation">
@@ -179,6 +222,33 @@ lang_pair: /publications/
     <summary>Core Insight</summary>
     <div class="insight-content">The model compares quality verification before reviews appear with verification after reviews are observed. Early verification shapes beliefs but incurs upfront costs; responsive verification can selectively counter negatively biased reviews and may be more profitable when review volatility is high. The best approach depends on verification costs and review bias.</div>
   </details>
+</div>
+
+<div class="pub-item">
+  <div class="pub-citation">
+    Xianjun Geng, Nicholas G. Hall, Rakesh R. Mallipeddi, <b>Yinliang (Ricky) Tan</b>,
+    "The Business of Sports: An Operations Perspective",
+    <i>Production and Operations Management</i>, 35(6), 2417–2436, 2026-06.
+    <br><small>Online-first version: January 19, 2026.</small>
+    <span class="pub-links">
+      <a href="https://doi.org/10.1177/10591478251406726" target="_blank" rel="noopener">[Journal]</a> |
+      <details class="cite-box">
+        <summary class="cite-toggle">[Cite]</summary>
+        <div class="bibtex-code">
+@article{geng2026sports,
+  title={The Business of Sports: An Operations Perspective},
+  author={Geng, Xianjun and Hall, Nicholas G. and Mallipeddi, Rakesh R. and Tan, Yinliang},
+  journal={Production and Operations Management},
+  volume={35},
+  number={6},
+  pages={2417--2436},
+  year={2026},
+  doi={10.1177/10591478251406726}
+}
+        </div>
+      </details>
+    </span>
+  </div>
 </div>
 
 <div class="pub-item">
